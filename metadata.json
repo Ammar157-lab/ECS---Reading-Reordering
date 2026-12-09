@@ -1,0 +1,6 @@
+{
+  "name": "Reading Order Studio",
+  "description": "Interactive Reading Part 2 sentence ordering practice platform with 55 passages, a 4-minute countdown timer, drag-and-drop sequencing, and detailed cohesion rationales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
